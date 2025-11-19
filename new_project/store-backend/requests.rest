@@ -1,0 +1,44 @@
+### Signup User
+POST http://localhost:5000/api/auth/signup
+Content-Type: application/json
+
+{
+  "name": "Samiksha",
+  "email": "samiksha@example.com",
+  "password": "123456",
+  "role": "owner"
+}
+
+### Login User
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "samiksha@example.com",
+  "password": "123456"
+}
+
+### Create Store (Owner Only)
+POST http://localhost:5000/api/stores/create
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwicm9sZSI6Im93bmVyIiwiaWF0IjoxNzYyOTU0ODQ4LCJleHAiOjE3NjMwNDEyNDh9._YF1VyXNeFBfz3IlJSybyQ155lZLv7LiNS_KH55SM8k
+Content-Type: application/json
+
+{
+  "name": "Samiksha Super Store"
+}
+
+### Add Rating
+POST http://localhost:5000/api/rate
+Content-Type: application/json
+
+{
+  "productId": 1,
+  "userId": 1,
+  "rating": 4,
+  "review": "Nice product"
+}
+
+### Get My Store (Owner Dashboard)
+GET http://localhost:5000/api/stores/my-store
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwicm9sZSI6Im93bmVyIiwiaWF0IjoxNzYyOTU0ODQ4LCJleHAiOjE3NjMwNDEyNDh9._YF1VyXNeFBfz3IlJSybyQ155lZLv7LiNS_KH55SM8k
+

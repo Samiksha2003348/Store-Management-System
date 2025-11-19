@@ -1,0 +1,93 @@
+/* Main container */
+.signup-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #1e293b; /* dark background like dashboard */
+  font-family: 'Inter', sans-serif;
+}
+
+/* Card */
+.signup-card {
+  background-color: #111827; /* dark card matching dashboard */
+  padding: 2.5rem 3rem;
+  border-radius: 1rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  width: 400px;
+  color: #f9fafb; /* light text color */
+}
+
+/* Title */
+.signup-title {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #f9fafb; /* same as text */
+}
+
+/* Form styles */
+.signup-form .input-group {
+  margin-bottom: 1rem;
+}
+
+.signup-form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #cbd5e1; /* lighter gray text */
+  font-weight: 500;
+}
+
+.signup-form input,
+.signup-form select {
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  border-radius: 0.5rem;
+  border: 1px solid #334155; /* darker border for dark theme */
+  background-color: #1f2937; /* input background */
+  color: #f9fafb;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.signup-form input:focus,
+.signup-form select:focus {
+  border-color: #3b82f6; /* primary blue accent */
+}
+
+/* Button */
+.signup-btn {
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 0.5rem;
+  background-color: #3b82f6; /* dashboard primary button */
+  color: #f9fafb;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.signup-btn:hover {
+  background-color: #2563eb; /* slightly darker on hover */
+}
+
+/* Bottom text */
+.signup-login-text {
+  text-align: center;
+  margin-top: 1rem;
+  color: #94a3b8; /* muted light gray */
+}
+
+.signup-login-text a {
+  color: #3b82f6;
+  text-decoration: none;
+}
+
+.signup-login-text a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,167 @@
+.admin-container {
+  background: #000;
+  min-height: 100vh;
+  padding: 2rem;
+  color: #fff;
+}
+
+.admin-title {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 900;
+  color: #3b82f6;
+  margin-bottom: 30px;
+}
+
+/* Create Store Form */
+.form-card {
+  width: 400px;
+  margin: auto;
+  background: #111827;
+  border: 1px solid #374151;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+}
+
+.form-card h2 {
+  font-size: 22px;
+  color: #60a5fa;
+  margin-bottom: 15px;
+}
+
+.form-card input,
+.form-card select {
+  width: 100%;
+  padding: 12px;
+  background: #1f2937;
+  border: 1px solid #374151;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  color: white;
+}
+
+.form-card input:focus,
+.form-card select:focus {
+  border-color: #2563eb;
+  outline: none;
+}
+
+.add-btn {
+  width: 100%;
+  padding: 12px;
+  background: #2563eb;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Search */
+.search-box {
+  width: 450px;
+  margin: auto;
+  margin-bottom: 30px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 12px;
+  background: #1f2937;
+  border: 1px solid #374151;
+  color: white;
+  border-radius: 10px;
+}
+
+/* Store Grid */
+.section-title {
+  font-size: 28px;
+  color: #60a5fa;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.store-grid {
+  display: grid;
+  gap: 20px;
+  justify-content: center;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+/* Store Card */
+.store-card {
+  background: #111827;
+  border: 1px solid #374151;
+  padding: 18px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.store-name {
+  background: #1f2937;
+  border: 1px solid #374151;
+  border-radius: 10px;
+  padding: 10px;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.owner-label {
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+.owner-select {
+  background: #1f2937;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #374151;
+  color: white;
+}
+
+.btn-row {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.edit-btn,
+.delete-btn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* Button Styling */
+.edit-btn {
+  color: #3b82f6;
+  border: 1px solid #3b82f6;
+  background: transparent;
+}
+.edit-btn:hover {
+  background: #3b82f6;
+  color: white;
+}
+
+.delete-btn {
+  color: #ef4444;
+  border: 1px solid #ef4444;
+  background: transparent;
+}
+.delete-btn:hover {
+  background: #ef4444;
+  color: white;
+}

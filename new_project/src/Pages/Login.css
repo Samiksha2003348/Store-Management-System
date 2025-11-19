@@ -1,0 +1,91 @@
+/* Main container */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #1e293b; /* dashboard dark background */
+  font-family: 'Inter', sans-serif;
+}
+
+/* Card */
+.auth-card {
+  background-color: #111827; /* dark card like dashboard */
+  padding: 2.5rem 3rem;
+  border-radius: 1rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  width: 400px;
+  color: #f9fafb; /* light text */
+  text-align: center;
+}
+
+/* Title */
+.auth-card h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #f9fafb;
+}
+
+/* Input groups */
+.input-group {
+  margin-bottom: 1rem;
+  text-align: left;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #cbd5e1; /* light gray label */
+  font-weight: 500;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  border-radius: 0.5rem;
+  border: 1px solid #334155; /* dark border for dark theme */
+  background-color: #1f2937; /* input background */
+  color: #f9fafb;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.input-group input:focus {
+  border-color: #3b82f6; /* blue accent focus */
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 0.5rem;
+  background-color: #3b82f6; /* dashboard primary button */
+  color: #f9fafb;
+  border: none;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #2563eb; /* darker blue hover */
+}
+
+/* Bottom text */
+.auth-card p {
+  margin-top: 1rem;
+  color: #94a3b8; /* muted light gray */
+}
+
+.auth-card p a {
+  color: #3b82f6;
+  text-decoration: none;
+}
+
+.auth-card p a:hover {
+  text-decoration: underline;
+}
